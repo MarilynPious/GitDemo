@@ -1,2 +1,2 @@
 Welcome to the version control
-This change is made in feature branch.
+This line is added from conflict-demo branch.
